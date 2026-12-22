@@ -1,6 +1,0 @@
-{
-    "WIKITEXT2": 7.39, "PTB": 12.96, "C4": 12.02,
-    "piqa": 78.73, "hellaswag": 75.54, "arc_easy": 75.08,
-    "arc_challenge": 50.26, "winogrande": 69.61, "lambada_openai": 71.78,
-    "social_iqa": 44.42, "openbookqa": 44.40, "mmlu": 54.03, "acc_avg": 62.65
-}

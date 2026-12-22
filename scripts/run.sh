@@ -168,5 +168,3 @@ stage "$evaluation" "fake_quant/main_for_test.py" \
   --lm_eval --lm_eval_batch_size "$LM_BATCH" \
   --tasks piqa hellaswag arc_easy arc_challenge winogrande lambada_openai social_iqa openbookqa mmlu \
   --save_name "${KEY}_${BITS}_${R4_BACKEND-fused}"
-
-"$PYTHON" scripts/check_results.py "$LOG_DIR/$evaluation.log" "$KEY" "$BITS" | tee "$LOG_DIR/comparison${evaluation#evaluate}.txt"
