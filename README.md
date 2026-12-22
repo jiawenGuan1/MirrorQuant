@@ -3,6 +3,13 @@
 <h1>MirrorQuant: Learnable Householder Rotations for Low-Bit LLM Quantization</h1>
 
 <p>
+  <a href="https://arxiv.org/abs/2612.32221"><img src="https://img.shields.io/badge/arXiv-2612.32221-b31b1b.svg?logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://arxiv.org/pdf/2612.32221"><img src="https://img.shields.io/badge/Paper-PDF-4b5563.svg?logo=adobeacrobatreader&logoColor=white" alt="Paper PDF"></a>
+  <img src="https://img.shields.io/badge/ICLR-2027-6d28d9.svg" alt="ICLR 2027">
+  <a href="https://github.com/jiawenGuan1/MirrorQuant/stargazers"><img src="https://img.shields.io/github/stars/jiawenGuan1/MirrorQuant?style=flat&logo=github&color=f59e0b" alt="GitHub stars"></a>
+</p>
+
+<p>
   <strong>🚀 This repository contains the official code for <strong>MirrorQuant</strong>.</strong><br>
   <strong>⭐ If you like our work, please support us with a star</strong>
 </p>
@@ -161,3 +168,16 @@ Results are saved in `logs/<model>/`.
 ## Acknowledgements
 
 This code is developed on top of [DartQuant](https://github.com/CAS-CLab/DartQuant).
+
+## Citation
+
+If you find this repository helpful, please consider citing our work:
+
+```bibtex
+@inproceedings{guan2026mirrorquant,
+  title={MirrorQuant: Learnable Householder Rotations for Low-Bit LLM Quantization},
+  author={Jiawen Guan and Weikang Meng and Zheng Zhang},
+  booktitle={Proc. of the International Conference on Learning Representations ({ICLR})},
+  year={2026}
+}
+```
